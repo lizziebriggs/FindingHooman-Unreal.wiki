@@ -48,9 +48,9 @@ Deuteranopia
 
 ## UI
 The UI uses a readable font, however, it could be resizable. The font has a visible contrast to the background but this could be increased slightly, or a darker model could be offered.
-If considered with a gendered market the game is currently directed to young female players, which seems like a quite limited audience. Meanwhile maintaining the 'kawaii' style the game style and colour palette could be neutralised to be attractive for all younger players from kids to teens.
+The game's UI is currently mainly pink which is easily linked to a more feminine target audience, meaning it may limit the possible audience. Meanwhile maintaining the 'kawaii' style the game style and colour palette could be neutralised to be attractive for all younger players from kids to teens that might not be such fans of pink.
 ### HUD
-The mini map needs to be resizable
+The mini-map needs to be resizable
 
 
 
