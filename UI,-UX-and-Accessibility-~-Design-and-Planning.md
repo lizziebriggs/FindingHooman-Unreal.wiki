@@ -6,8 +6,7 @@ Beta prototype created by the original team:
 Beta UI:
 ![MenuCollage](https://user-images.githubusercontent.com/58009594/151229091-ea52bb4c-cafa-409d-965e-38be211d1286.png)
 ### Planning for final prototype:
-The UX design began by laying down a map for the gameplay to help to consider possible UX issues that we might come across.
-![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
+
 ## UX
 The game is currently categorised as a puzzle game, however, it is not for now providing the player with a challenge. To maintain the player's interest and possibly reach the flow zone, challenging elements need to be introduced to the gameplay. The team will be designing puzzles to implement.
 
@@ -18,6 +17,11 @@ Based on this following tasks should be prioritised:
 - Animations need to be smoother, increased and redesigned.
 - Spatial UI could advise the player of nearby interactive objects
 - Direction helper could be introduced as default or a setting
+
+
+A new map created to support some of the new requirements:
+![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
+
 
 ## Accessibility:
 
