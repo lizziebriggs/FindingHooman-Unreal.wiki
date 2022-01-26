@@ -9,7 +9,15 @@ Beta UI:
 The UX design began by laying down a map for the gameplay to help to consider possible UX issues that we might come across.
 ![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
 ## UX
+The game is currently categorised as a puzzle game, however, it is not for now providing the player with a challenge. To maintain the player's interest and possibly reach the flow zone, challenging elements need to be introduced to the gameplay. The team will be designing puzzles to implement.
+
+Based on focus group user testing the style of the game was received well, but the camera movements and animations were addressed as confusing. Also, the lack of help for the player of what they are meant to be doing was brought up.
+
+Based on this following tasks should be prioritised:
 - The camera movements and speed require redesign.
+- Animations need to be smoother, increased and redesigned.
+- Spatial UI could advise the player of nearby interactive objects
+- Direction helper could be introduced as default or a setting
 
 ## Accessibility:
 - Allow the user to manage camera sensitivity
@@ -30,6 +38,8 @@ Deuteranopia
 ## UI
 The UI uses a readable font, however, it could be resizable. The font has a visible contrast to the background but this could be increased slightly, or a darker model could be offered.
 If considered with a gendered market the game is currently directed to young female players, which seems like a quite limited audience. Meanwhile maintaining the 'kawaii' style the game style and colour palette could be neutralised to be attractive for all younger players from kids to teens.
+### HUD
+The mini map needs to be resizable
 
 
 
