@@ -15,6 +15,8 @@ The UX design began by laying down a map for the gameplay to help to consider po
 - Allow the user to manage camera sensitivity
 -
 ### Colour Blindness
+The gameplay does not rely on colour so there should be no problem to make it accessible for everyone with any colour vision deficiencies.
+Currently, the game uses high contract but this will probably change during design development, so the colour blindness accessibility will need to be re-considered. At the moment, the game shows as below with different filters:
 Protanomaly
 ![Protanomaly](https://user-images.githubusercontent.com/58009594/151227910-5ea0a613-bd70-498e-a5af-d1e79e7f6658.JPG)
 Protanopia
@@ -26,7 +28,8 @@ Deuteranopia
 
 
 ## UI
-
+The UI uses a readable font, however, it could be resizable. The font has a visible contrast to the background but this could be increased slightly, or a darker model could be offered.
+If considered with a gendered market the game is currently directed to young female players, which seems like a quite limited audience. Meanwhile maintaining the 'kawaii' style the game style and colour palette could be neutralised to be attractive for all younger players from kids to teens.
 
 
 
