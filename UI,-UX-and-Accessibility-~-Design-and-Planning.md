@@ -20,8 +20,15 @@ Based on this following tasks should be prioritised:
 - Direction helper could be introduced as default or a setting
 
 ## Accessibility:
-- Allow the user to manage camera sensitivity
--
+
+### Planning Settings:
+- Adjustable camera sensitivity
+- Reconfigurable controls
+- Contrast settings
+- Adjustable font size
+- Adjustable HUD size
+
+
 ### Colour Blindness
 The gameplay does not rely on colour so there should be no problem to make it accessible for everyone with any colour vision deficiencies.
 Currently, the game uses high contract but this will probably change during design development, so the colour blindness accessibility will need to be re-considered. At the moment, the game shows as below with different filters:
