@@ -20,6 +20,7 @@ Based on this, the following items should be done:
 - Animations need to be smoother, increased and redesigned.
 - Spatial UI could advise the player of nearby interactive objects.
 - Direction helper could be introduced as default or a setting.
+- In game tutorial at the beginning.
 
 A new map created to support some of the new requirements (detailed gameplay design still in progress):
 ![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
