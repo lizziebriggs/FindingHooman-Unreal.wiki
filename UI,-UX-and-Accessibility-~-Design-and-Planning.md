@@ -1,4 +1,4 @@
-This page will go through the progression of the UX, Accessibility and UI design for the project.
+This page will go through the progression of the UX-, Accessibility- and UI design for the project.
 
 Beta prototype created by the original team:
 ![map](https://user-images.githubusercontent.com/58009594/151228047-38b402c5-7525-438d-9011-7c2dc311a20a.JPG)
@@ -8,24 +8,27 @@ Beta UI:
 ### Planning for final prototype:
 
 ## UX
-The game is currently categorised as a puzzle game, however, it is not for now providing the player with a challenge. To maintain the player's interest and possibly reach the flow zone, challenging elements need to be introduced to the gameplay. The team will be designing puzzles to implement.
+The game is currently categorised as a puzzle game, however, it is not for now providing the player with a challenge. To maintain the player's interest and possibly reach the flow state, challenging elements need to be introduced to the gameplay. The team will be designing puzzles to implement.
 
 Based on focus group user testing the style of the game was received well, but the camera movements and animations were addressed as confusing. Also, the lack of help for the player of what they are meant to be doing was brought up.
 
-Based on this following tasks should be prioritised:
+As the game is very playful and interactive, the UI could maintain this approach. See in sketches ideas for implementation.
+
+Based on this, following items should be done:
+- Designing feedback.
 - The camera movements and speed require redesign.
 - Animations need to be smoother, increased and redesigned.
-- Spatial UI could advise the player of nearby interactive objects
-- Direction helper could be introduced as default or a setting
+- Spatial UI could advise the player of nearby interactive objects.
+- Direction helper could be introduced as default or a setting.
 
-
-A new map created to support some of the new requirements:
+A new map created to support some of the new requirements (detailed gameplay design still in progress):
 ![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
 
 
 ## Accessibility:
 
 ### Planning Settings:
+- Sound Settings
 - Adjustable camera sensitivity
 - Reconfigurable controls
 - Contrast settings
@@ -49,8 +52,16 @@ Deuteranopia
 ## UI
 The UI uses a readable font, however, it could be resizable. The font has a visible contrast to the background but this could be increased slightly, or a darker model could be offered.
 The game's UI is currently mainly pink which is easily linked to a more feminine target audience, meaning it may limit the possible audience. Meanwhile maintaining the 'kawaii' style the game style and colour palette could be neutralised to be attractive for all younger players from kids to teens that might not be such fans of pink.
+
+
 ### HUD
-The mini-map needs to be resizable
+- The mini-map needs to be resizable.
+- Markers on the map needs to stand out.
+- Guiding elements can be increased.
 
+### UI Sketches
 
+![271983255_1107090946772855_1418819380616343423_n](https://user-images.githubusercontent.com/58009594/151348250-3a0082d7-a89d-4b62-909a-493f7f6f7fd2.jpg)
+![272302462_349852486987154_3666255783123744601_n](https://user-images.githubusercontent.com/58009594/151348258-41f70f0e-22b0-451a-a2ab-afd99c444e02.jpg)
+![272537022_325370729516623_4014322765266899416_n](https://user-images.githubusercontent.com/58009594/151348262-b71cc43e-38de-4cc5-91a4-783a3d352b0c.jpg)
 
