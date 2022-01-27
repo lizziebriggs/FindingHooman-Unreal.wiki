@@ -14,7 +14,7 @@ Based on focus group user testing the style of the game was received well, but t
 
 As the game is very playful and interactive, the UI could maintain this approach. See in sketches ideas for implementation.
 
-Based on this, following items should be done:
+Based on this, the following items should be done:
 - Designing feedback.
 - The camera movements and speed require redesign.
 - Animations need to be smoother, increased and redesigned.
@@ -61,7 +61,14 @@ The game's UI is currently mainly pink which is easily linked to a more feminine
 
 ### UI Sketches
 
+Below are some initial sketches that will be developed together with the artists. Also, ideas of making the UI interactive and fun for players are listed.
+
+
+### Doge Customisation
+A metagame will be introduced, allowing the player receive hats by collecting acorns for the squirrel cousins in the park. The UI will implement sound feedback for selections and actions, also subtle feedback on the current selection is given. The 3D model of the dog wearing the hats will be slightly interactable, for instance, if you hover or click on the tail it will wag.
 ![271983255_1107090946772855_1418819380616343423_n](https://user-images.githubusercontent.com/58009594/151348250-3a0082d7-a89d-4b62-909a-493f7f6f7fd2.jpg)
+The relationships tab will show the dogs the player have been interacted with and their relationships. This will help the player to take on more 2side quests2 and become very good friends with the dogs. The dog's profiles could also be interactive; for example, if you tickle the dog's nose they will react.
 ![272302462_349852486987154_3666255783123744601_n](https://user-images.githubusercontent.com/58009594/151348258-41f70f0e-22b0-451a-a2ab-afd99c444e02.jpg)
+The specific settings that will be implemented are still under planning as the gameplay and design need to develop further. An idea of a 2D animated dog popping up in some settings could make this menu more fun.
 ![272537022_325370729516623_4014322765266899416_n](https://user-images.githubusercontent.com/58009594/151348262-b71cc43e-38de-4cc5-91a4-783a3d352b0c.jpg)
 
