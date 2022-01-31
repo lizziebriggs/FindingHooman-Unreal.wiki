@@ -29,15 +29,15 @@ As the game is very playful and interactive, the UI could maintain this approach
 
 
 
-Based on this, the following items should be done:
-- Designing feedback.
-- The camera movements and speed require redesign.
+Based on the user testing, the following items should be considered:
+- Designing additional feedback to the player (Sound, Visual, Haptic)
+- The camera movements and speed require redesign to avoid usability issues and improve UX.
 - Animations need to be smoother, increased and redesigned.
-- Spatial UI could advise the player of nearby interactive objects.
-- Direction helper could be introduced as default or a setting.
+- Player guidance features should be improved, such as direction helpers (Should be removable).
+- Implementing an (optional) spatial UI to inform the player of nearby interactive objects.
 - In-game tutorial at the beginning.
 
-A new map created to support some of the new requirements (detailed gameplay design still in progress):
+A new map below is created to support some of the new requirements (detailed gameplay design still in progress):
 
 
 ![Untitled-1](https://user-images.githubusercontent.com/58009594/151231826-ff07b173-530f-4273-a48a-caee879f3fc9.jpg)
