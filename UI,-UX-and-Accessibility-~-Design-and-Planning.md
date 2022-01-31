@@ -25,7 +25,7 @@ Based on focus group user testing the style of the game was received well, but t
 
 
 
-As the game is very playful and interactive, the UI could maintain this approach. See in [sketches]https://github.com/lizziebriggs/FindingHooman-Unreal/wiki/UI,-UX-and-Accessibility-~-Design-and-Planning#ui-sketches for ideas of implementation.
+As the game is very playful and interactive, the UI could maintain this approach. See in [sketches](https://github.com/lizziebriggs/FindingHooman-Unreal/wiki/UI,-UX-and-Accessibility-~-Design-and-Planning#ui-sketches) for ideas of implementation.
 
 
 
