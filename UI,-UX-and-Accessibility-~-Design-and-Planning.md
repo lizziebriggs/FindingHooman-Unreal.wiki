@@ -63,7 +63,7 @@ A new map below is created to support some of the new requirements (detailed gam
 ### Colour Blindness
 
 
-As the game does not rely on colour, it should not have a reason to create any unnecessary barriers for those with colour vision deficiencies. Currently, the game uses strong shadows making elements clearly visible, however, the main colour used in the environment is bright green which does not make it very visually pleasing or interesting. As the game elements will be increased higher contrast items will help spot them for all players.
+As the game does not rely on colour, it should not have a reason to create any unnecessary barriers for those with colour vision deficiencies. Currently, the game uses strong shadows making elements clearly visible, however, the main colour used in the environment is bright green which does not make it very visually pleasing or interesting. As the game elements will be increased (such as collectables and other interactions), higher contrast items will help spot them for all players.
 
 
 Protanomaly
