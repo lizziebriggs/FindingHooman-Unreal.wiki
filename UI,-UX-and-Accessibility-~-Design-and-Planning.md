@@ -55,6 +55,9 @@ A new map below is created to support some of the new requirements (detailed gam
 - Contrast settings
 - Adjustable font size
 - Adjustable HUD size
+- Optional Spatial UI
+- Optional/Dynamic Direction helpers
+- Feedback adjustments (for instance, haptic)
 
 
 ### Colour Blindness
