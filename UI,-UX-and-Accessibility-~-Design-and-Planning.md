@@ -1,4 +1,4 @@
-This page will go through the progression of the UX-, Accessibility- and UI design for the project by [Leenajvp](https://github.com/leenajvp) from the second term of the University Module. The initial game prototype have been created in the first term by the original team.
+This page will go through the progression of the UX-, Accessibility- and UI design for the project by [Leenajvp](https://github.com/leenajvp) over the second term of the University Module. The initial game prototype have been created in the first term by the original team.
 
 Beta prototype created by the original team:
 
