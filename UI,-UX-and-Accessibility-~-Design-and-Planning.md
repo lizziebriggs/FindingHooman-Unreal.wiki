@@ -1,10 +1,12 @@
 This page will go through the progression of the UX-, Accessibility- and UI design for the project by [Leenajvp](https://github.com/leenajvp) over the second term of the University Module. The beta prototype have been created in the first term by the original team.
 
+The game was originally created for a game jam where the given theme was "Smell", for the second term this game is completed and extended.
+
 
 Beta prototype gameplay:
 
 
-The player's character is a dog (Shiba) that have lost their owner. As they wander around the island styled park they see objects that they can sniff (Interactions on key E) when dialogue pops up from the bottom of the game suggesting if the object belongs to the owner. If it belongs to the owner a "Smell trail" appears and when followed the player will be led to another object or NPC. 
+The player's character is a dog (Shiba) that have lost their owner. As they wander around the island styled park they see objects that they can sniff (Interactions on key E) when dialogue pops up from the bottom of the game suggesting if the object belongs to the owner. If it belongs to the owner a "Smell trail" appears and when followed the player will be led to another object or NPC. If the player smells bad-smelling objects such as a bin the screen turns green and has a wavy texture to indicate the bad smell. The game is won by finding the owner when the good smell trails are followed.
 
 
 Beta prototype:
