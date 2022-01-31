@@ -55,9 +55,11 @@ Deuteranopia
 The game Calico (Peachy Keen Games, 2020) introduces a nice, calming and pleasing visual style of game that would work as great source of inspiration for the new colour palette.
 
 ![image](https://user-images.githubusercontent.com/58009594/151852547-16721b1d-7ef2-4756-a784-bff4114bf909.png)
+_Calico, (Peachy Keen Games, 2020)_
+![image](https://user-images.githubusercontent.com/58009594/151852669-d2029665-2b29-4fbe-b359-af39da761c68.png)
+_Calico, (Peachy Keen Games, 2020)_
 
-https://media.discordapp.net/attachments/936021259458871346/936027644548501524/ss_856d591d3bfbc15680fab3af2817b584b080b24e.png?width=1248&height=676
-
+My suggestion would be to use smoother green tones and add blue-green/turquoise shades for the natural elements as they are considered calming. Added elements of soft orange and soft pinkish-red would attract the user to maybe explore certain places and create a visually pleasing palette. 
 
 ## UI
 The UI uses a readable font, however, it could be resizable. The font has a visible contrast to the background but this could be increased slightly, or a darker model could be offered. 
