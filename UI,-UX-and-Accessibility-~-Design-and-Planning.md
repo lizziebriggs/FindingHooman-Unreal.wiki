@@ -38,8 +38,11 @@ A new map created to support some of the new requirements (detailed gameplay des
 
 
 ### Colour Blindness
-The gameplay does not rely on colour so there should be no problem to make it accessible for everyone with any colour vision deficiencies.
-Currently, the game uses high contract but this will probably change during design development, so the colour blindness accessibility will need to be re-considered. At the moment, the game shows as below with different filters:
+
+
+As the game does not rely on colour, it should not have a reason to create any unnecessary barriers for those with colour vision deficiencies. The game uses strong shadows currently making elements clearly visible, however, the main colour used in the environment is bright green which does not make it very visually pleasing or interesting. As the game elements will be increased higher contrast items will help spot them for all players.
+
+
 Protanomaly
 ![Protanomaly](https://user-images.githubusercontent.com/58009594/151227910-5ea0a613-bd70-498e-a5af-d1e79e7f6658.JPG)
 Protanopia
@@ -48,6 +51,12 @@ Deuteranomaly
 ![Deuteranomaly](https://user-images.githubusercontent.com/58009594/151227934-e8c7a964-8a18-499f-96a9-c832650b012c.JPG)
 Deuteranopia
 ![Deuteranopia](https://user-images.githubusercontent.com/58009594/151227927-ab685de8-0d42-460f-98dd-145a88dc6dfb.JPG)
+
+The game Calico (Peachy Keen Games, 2020) introduces a nice, calming and pleasing visual style of game that would work as great source of inspiration for the new colour palette.
+
+![image](https://user-images.githubusercontent.com/58009594/151852547-16721b1d-7ef2-4756-a784-bff4114bf909.png)
+
+https://media.discordapp.net/attachments/936021259458871346/936027644548501524/ss_856d591d3bfbc15680fab3af2817b584b080b24e.png?width=1248&height=676
 
 
 ## UI
