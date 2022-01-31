@@ -11,7 +11,7 @@ Beta UI:
 ![MenuCollage](https://user-images.githubusercontent.com/58009594/151229091-ea52bb4c-cafa-409d-965e-38be211d1286.png)
 
 
-### Planning for final prototype:
+# Planning for final prototype:
 
 
 ## UX
