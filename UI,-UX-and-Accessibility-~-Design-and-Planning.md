@@ -136,7 +136,7 @@ The relationships tab will show the dogs the player have been interacted with an
 ![272302462_349852486987154_3666255783123744601_n](https://user-images.githubusercontent.com/58009594/151348258-41f70f0e-22b0-451a-a2ab-afd99c444e02.jpg)
 
 
-### Relationships
+### Settings
 
 
 The specific settings that will be implemented are still under planning as the gameplay and design need to develop further. An idea of a 2D animated dog popping up in some settings could make this menu more fun.
