@@ -1,6 +1,8 @@
 This page will go through the progression of the UX-, Accessibility- and UI design for the project.
 
 Beta prototype created by the original team:
+
+
 ![map](https://user-images.githubusercontent.com/58009594/151228047-38b402c5-7525-438d-9011-7c2dc311a20a.JPG)
 
 Beta UI:
