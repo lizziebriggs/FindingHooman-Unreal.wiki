@@ -127,10 +127,16 @@ A metagame will be introduced, allowing the player receive hats by collecting ac
 ![271983255_1107090946772855_1418819380616343423_n](https://user-images.githubusercontent.com/58009594/151348250-3a0082d7-a89d-4b62-909a-493f7f6f7fd2.jpg)
 
 
+### Relationships
+
+
 The relationships tab will show the dogs the player have been interacted with and their relationships. This will help the player to take on more 2side quests2 and become very good friends with the dogs. The dog's profiles could also be interactive; for example, if you tickle the dog's nose they will react.
 
 
 ![272302462_349852486987154_3666255783123744601_n](https://user-images.githubusercontent.com/58009594/151348258-41f70f0e-22b0-451a-a2ab-afd99c444e02.jpg)
+
+
+### Relationships
 
 
 The specific settings that will be implemented are still under planning as the gameplay and design need to develop further. An idea of a 2D animated dog popping up in some settings could make this menu more fun.
