@@ -41,9 +41,9 @@ As the game is very playful and interactive, the UI could maintain this approach
 Based on the user testing, the following items should be considered:
 - In-game tutorial at the beginning.
 - Designing additional feedback to the player (Sound, Visual, Haptic)
-- The camera movements and speed require redesign to avoid usability issues and improve UX.
+- The camera movements and speed require redesign to avoid usability issues and improve UX, the character should rotate with the camera.
 - Animations need to be smoother, increased and redesigned.
-- Player guidance features should be improved, such as direction helpers (Should be removable).
+- Player guidance features should be improved, such as direction helpers (Should be removable), dialogue requires "next" button advice.
 - Implementing an (optional) spatial UI to inform the player of nearby interactive objects.
 - Possibly show smell trail also on mini-map.
 
