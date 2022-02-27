@@ -5,13 +5,15 @@ In the alpha prototype, the settings are suggestions and may change during devel
 
 Video Demonstration:
 
-[![Everything Is AWESOME](https://user-images.githubusercontent.com/58009594/155889168-9ee77e29-1a79-4052-b4c7-0256f033e092.mp4)](https://user-images.githubusercontent.com/58009594/155889168-9ee77e29-1a79-4052-b4c7-0256f033e092.mp4)
+[![img_tag](https://user-images.githubusercontent.com/58009594/155889212-d20a538d-8b02-4407-b891-0ea3075ce716.mp4)
 
 
 
 
 
 
+
+https://user-images.githubusercontent.com/58009594/155889212-d20a538d-8b02-4407-b891-0ea3075ce716.mp4
 
 
 
