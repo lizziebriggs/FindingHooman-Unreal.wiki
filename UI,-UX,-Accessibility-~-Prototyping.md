@@ -1,4 +1,4 @@
-Alpha prototype for testing is available [here](https://retailrush.invisionapp.com/console/share/EFXW5H4GPMB/881867503)
+Alpha prototype for testing is available [here](https://retailrush.invisionapp.com/console/FHUI-ckzy3krxt0l9w014248892ik4/cl05cl6og01yi01e23du5hxiy/play)
 
 
 In the alpha prototype, the settings are suggestions and may change during development. Backgrounds and images are placeholders to help visualise the look.
