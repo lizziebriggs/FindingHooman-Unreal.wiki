@@ -3,17 +3,9 @@ Alpha prototype for testing is available [here](https://retailrush.invisionapp.c
 
 In the alpha prototype, the settings are suggestions and may change during development. Backgrounds and images are placeholders to help visualise the look.
 
-Video Demonstration:
-
-[![img_tag](https://user-images.githubusercontent.com/58009594/155889212-d20a538d-8b02-4407-b891-0ea3075ce716.mp4)
+[Video Demonstration](https://user-images.githubusercontent.com/58009594/155889278-82516e20-61a6-4fe2-9f3c-0e7d9908bff5.mp4)
 
 
-
-
-
-
-
-https://user-images.githubusercontent.com/58009594/155889212-d20a538d-8b02-4407-b891-0ea3075ce716.mp4
 
 
 
