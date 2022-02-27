@@ -154,3 +154,12 @@ The specific settings that will be implemented are still under planning as the g
 
 ![272537022_325370729516623_4014322765266899416_n](https://user-images.githubusercontent.com/58009594/151348262-b71cc43e-38de-4cc5-91a4-783a3d352b0c.jpg)
 
+
+Created alpha prototype of the new UI is available [here](https://retailrush.invisionapp.com/console/share/EFXW5H4GPMB/881867506). Below is also a video demonstration:
+
+
+
+https://user-images.githubusercontent.com/58009594/155888881-fb56c544-47b7-49b7-a0e7-b8d81b442836.mp4
+
+
+
