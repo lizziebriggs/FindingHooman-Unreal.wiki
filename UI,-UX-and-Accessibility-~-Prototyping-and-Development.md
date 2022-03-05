@@ -4,4 +4,6 @@ Created alpha prototype of the new UI is available [here](https://findinghooman.
 
 
 
-https://user-images.githubusercontent.com/58009594/155888881-fb56c544-47b7-49b7-a0e7-b8d81b442836.mp4
+https://user-images.githubusercontent.com/58009594/156886787-c8c004d4-f054-4b6e-a59b-12775e0f175d.mp4
+
+
