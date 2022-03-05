@@ -1,1 +1,0 @@
-You can read about the implementation of elements discussed in [planning](https://github.com/lizziebriggs/FindingHooman-Unreal/wiki/Planning-UX-and-Accessibility-Design).
