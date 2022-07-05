@@ -1,4 +1,9 @@
-Recording of evaluation of the game developed in the first term.
+Written UX evaluation of the game including heuristics:
+
+[Complete UX Evaluation.pdf](https://github.com/lizziebriggs/FindingHooman-Unreal/files/9046180/Complete.UX.Evaluation.pdf)
+
+
+Video recording of evaluation of the game developed in the first term.
 
 
 
